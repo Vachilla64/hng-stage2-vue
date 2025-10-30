@@ -30,7 +30,7 @@ const handleSubmit = ({ email }) => {
   />
   <p class="mt-4 text-center text-sm text-gray-400">
     Already have an account?
-    <RouterLink to="/auth/login" class="font-medium text-blue-400 hover:text-blue-300">
+    <RouterLink to="/auth/login" class="font-medium text-pink-500 hover:text-blue-300">
       Log in
     </RouterLink>
   </p>

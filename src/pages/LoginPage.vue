@@ -36,7 +36,7 @@ const handleSubmit = ({ email, password }) => {
   <p v-if="authError" class="mt-3 text-center text-sm text-red-400">{{ authError }}</p>
   <p class="mt-4 text-center text-sm text-gray-400">
     Don't have an account?
-    <RouterLink to="/auth/signup" class="font-medium text-blue-400 hover:text-blue-300">
+    <RouterLink to="/auth/signup" class="font-medium text-pink-500 hover:text-blue-300">
       Sign up
     </RouterLink>
   </p>

@@ -79,7 +79,7 @@ const handleSubmit = (e) => {
         type="email"
         required
         v-model="email"
-        :class="['mt-1 block w-full px-4 py-2 bg-gray-700 border rounded-md shadow-sm placeholder-gray-400 focus:ring-blue-500 focus:border-blue-500 text-white', errors.email ? 'border-red-500' : 'border-gray-600']"
+        :class="['mt-1 block w-full px-4 py-2 bg-gray-700 border rounded-md shadow-sm placeholder-gray-400 focus:ring-pink-500 focus:border-blue-500 text-white', errors.email ? 'border-red-500' : 'border-gray-600']"
         placeholder="your.email@example.com"
         :aria-invalid="!!errors.email"
         aria-describedby="email-error"
@@ -97,7 +97,7 @@ const handleSubmit = (e) => {
         type="password"
         required
         v-model="password"
-        :class="['mt-1 block w-full px-4 py-2 bg-gray-700 border rounded-md shadow-sm placeholder-gray-400 focus:ring-blue-500 focus:border-blue-500 text-white', errors.password ? 'border-red-500' : 'border-gray-600']"
+        :class="['mt-1 block w-full px-4 py-2 bg-gray-700 border rounded-md shadow-sm placeholder-gray-400 focus:ring-pink-500 focus:border-blue-500 text-white', errors.password ? 'border-red-500' : 'border-gray-600']"
         placeholder="••••••"
         :aria-invalid="!!errors.password"
         aria-describedby="password-error"
@@ -109,7 +109,7 @@ const handleSubmit = (e) => {
       <button
         type="submit"
         :disabled="!isFormValid || isLoading"
-        :class="['w-full flex justify-center py-2.5 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white transition-colors', isFormValid && !isLoading ? 'bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500' : 'bg-gray-500 cursor-not-allowed']"
+        :class="['w-full flex justify-center py-2.5 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white transition-colors', isFormValid && !isLoading ? 'bg-pink-500 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-pink-500' : 'bg-gray-500 cursor-not-allowed']"
       >
         <span v-if="isLoading" class="animate-spin rounded-full h-5 w-5 border-b-2 border-white"></span>
         <span v-else>{{ buttonText }}</span>

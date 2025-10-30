@@ -37,10 +37,10 @@ const cardClasses = "bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700
       <h2 class="text-2xl font-semibold text-white mb-4">Quick Actions</h2>
       <RouterLink 
         to="/tickets"
-        class="rounded-md bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors"
+        class="rounded-md bg-pink-500 px-4 py-2 text-sm font-semibold !text-white shadow-sm hover:bg-pink-500 transition-colors"
       >
-        View All Tickets
-      </RouterLink>
+        Manage Tickets
+			</RouterLink>
     </div>
   </div>
 </template>

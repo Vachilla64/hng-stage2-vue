@@ -19,18 +19,18 @@ import { RouterLink } from 'vue-router';
     </div>
 
     <!-- Decorative Circles (match React) -->
-    <div class="absolute -top-40 -left-40 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl -z-20" aria-hidden="true" />
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-pink-500/20 rounded-full blur-3xl -z-20" aria-hidden="true" />
     <div class="absolute -bottom-40 -right-40 w-[28rem] h-[28rem] bg-emerald-500/20 rounded-full blur-3xl -z-20" aria-hidden="true" />
 
     <div class="relative z-10 max-w-3xl mx-auto">
       <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight text-white">
-        <span class="text-blue-400">Ticket</span>Track
+        <span class="text-pink-500">Ticket</span>Track
       </h1>
       <p class="mt-6 text-lg sm:text-xl leading-8 text-gray-300">
         A simple, multi-framework ticket manager. Create, track, and resolve issues consistently across stacks.
       </p>
       <div class="mt-10 flex items-center justify-center gap-x-4">
-        <RouterLink to="/auth/login" class="rounded-md bg-blue-600 px-4 py-2.5 text-base font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors">Login</RouterLink>
+        <RouterLink to="/auth/login" class="rounded-md bg-pink-500 px-4 py-2.5 text-base font-semibold text-white shadow-sm hover:bg-pink-500 transition-colors">Login</RouterLink>
         <RouterLink to="/auth/signup" class="text-base font-semibold leading-6 text-gray-300 hover:text-white transition-colors">Get Started →</RouterLink>
       </div>
     </div>

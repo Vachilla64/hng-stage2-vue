@@ -19,7 +19,7 @@ const handleLogout = () => {
   <header class="py-4 border-b border-gray-700/50 mb-8">
     <div class="flex justify-between items-center w-full">
       <div class="flex items-center space-x-6">
-        <RouterLink to="/dashboard" class="text-2xl font-bold text-blue-400 hover:text-blue-300 transition-colors">
+        <RouterLink to="/dashboard" class="text-2xl font-bold text-pink-500 hover:text-blue-300 transition-colors">
           TicketTrack
         </RouterLink>
         <nav class="hidden sm:flex space-x-4">
@@ -51,7 +51,7 @@ const handleLogout = () => {
         </span>
         <button
           @click="handleLogout"
-          class="rounded-md bg-red-600 px-3 py-1.5 text-sm font-semibold text-white shadow-sm hover:bg-red-500 transition-colors"
+          class="rounded-md bg-pink-600 px-3 py-1.5 text-sm font-semibold !text-white shadow-sm hover:bg-pink-500 transition-colors"
         >
           Logout
         </button>

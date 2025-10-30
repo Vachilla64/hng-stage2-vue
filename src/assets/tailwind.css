@@ -1,9 +1,81 @@
 
 @import "tailwindcss";
 
-/* Custom styles for the wavy background, consistent with React version */
-.wave-background {
-  background: linear-gradient(180deg, #1f2937 0%, #111827 80%), 
-              url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%232b3445" fill-opacity="0.15" d="M0,192L48,176C96,160,192,128,288,144C384,160,480,224,576,234.7C672,245,768,203,864,192C960,181,1056,203,1152,213.3C1248,224,1344,224,1392,224L1440,224L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path></svg>') no-repeat center bottom;
-  background-size: cover, 100% auto;
+
+/* Theme variables (React look — pink accent + light-mode tokens) */
+:root {
+  --brand-50: #fff1f8;
+  --brand-100: #ffe6f3;
+  --brand-500: #ec4899; /* pink-500 (React accent) */
+  --brand-600: #db2777; /* pink-600 */
+  --bg: #ffffff;
+  --text: #0b1230;
+  --muted: rgba(11,18,48,0.55);
+  --muted-2: rgba(11,18,48,0.4);
+  --card-border: rgba(11,18,48,0.06);
+  --shadow-strong: rgba(11,18,48,0.06);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans";
 }
+
+/* Force light-mode base so components render with the React light palette */
+html.light, html {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans";
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Text color mappings to match React — explicit, high-specificity overrides */
+.text-white, .text-gray-50 { color: var(--text) !important; }
+.text-gray-100, .text-gray-200, .text-gray-300 { color: var(--muted) !important; }
+.text-gray-400, .text-gray-500, .text-gray-600 { color: var(--muted-2) !important; }
+.text-black, .text-gray-900, .text-gray-800 { color: var(--text) !important; }
+
+/* Map common blue utilities to the React pink accent (prefer changing classes in components later) */
+.bg-blue-600, .bg-blue-500 { background-color: var(--brand-500) !important; color: #fff !important; }
+.text-blue-600, .text-blue-500, .text-blue-400, .text-blue-300 { color: var(--brand-500) !important; }
+.border-blue-600, .ring-blue-500 { border-color: var(--brand-500) !important; }
+.hover\:bg-blue-600, .hover\:bg-blue-500 { background-color: var(--brand-600) !important; }
+.focus\:ring-blue-500 { box-shadow: 0 0 0 3px rgba(236,72,153,0.14) !important; }
+
+/* Gray/background conversions so dark-mode classes don't break the light theme */
+.bg-gray-800, .bg-gray-700 { background-color: var(--bg) !important; }
+.bg-gray-900 { background-color: var(--bg) !important; }
+.text-white { color: var(--text) !important; }
+.border-gray-600, .border-gray-700\/50, .divide-gray-700\/50 { border-color: var(--card-border) !important; }
+
+/* Accent helper classes you can use in Vue templates */
+.text-accent { color: var(--brand-500) !important; }
+.bg-accent { background-color: var(--brand-500) !important; color: #fff !important; }
+.border-accent { border-color: var(--brand-500) !important; }
+
+/* Card look consistent with React */
+.card-like {
+  background: var(--bg);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 8px 24px var(--shadow-strong);
+  border-radius: 12px;
+}
+
+/* Wavy background — copied from React (pink waves + soft gradient).
+   Use .wave-background on the top-level layout container. */
+.wave-background {
+  background-color: var(--bg);
+  background-image: 
+
+		url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'>\n  <defs>\n    <pattern id='waves' x='0' y='0' width='120' height='60' patternUnits='userSpaceOnUse'>\n      <path d='M0 30 C 15 10, 45 10, 60 30 S 105 50, 120 30' fill='none' stroke='rgba(236,72,153,0.08)' stroke-width='2'/>\n    </pattern>\n  </defs>\n  <rect width='120' height='60' fill='url(%23waves)'/>\n</svg>");
+  background-size: 120px 60px;
+  background-attachment: fixed;
+  /* small padding so the top wave shows without overlapping content */
+  padding-top: 48px;
+}
+
+/* Link colors */
+.light a, a { color: var(--brand-500) !important; }
+.light a:hover, a:hover { color: var(--brand-600) !important; }
+
+/* Small utility tweaks */
+.light .placeholder-gray-400::placeholder { color: rgba(0,0,0,0.4) !important; }
+.light .shadow-2xl { box-shadow: 0 10px 30px rgba(0,0,0,0.06) !important; }
+

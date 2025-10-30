@@ -105,7 +105,7 @@ const remove = (id) => {
           <textarea v-model="form.description" class="mt-1 w-full px-3 py-2 rounded-md bg-gray-700 border border-gray-600 text-white" rows="3" placeholder="Additional details (optional)"></textarea>
         </div>
         <div class="md:col-span-3 flex justify-end">
-          <button class="rounded-md bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors">Create</button>
+          <button class="rounded-md bg-pink-500 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-pink-500 transition-colors">Create</button>
         </div>
       </form>
     </div>
@@ -136,7 +136,7 @@ const remove = (id) => {
               <p class="text-gray-500 text-xs mt-1">Created {{ new Date(t.createdAt).toLocaleString() }}</p>
             </div>
             <div class="flex gap-2">
-              <button @click="startEdit(t)" class="rounded-md bg-blue-600 px-3 py-1.5 text-white text-sm">Edit</button>
+              <button @click="startEdit(t)" class="rounded-md bg-pink-500 px-3 py-1.5 text-white text-sm">Edit</button>
               <button @click="remove(t.id)" class="rounded-md bg-red-600 px-3 py-1.5 text-white text-sm">Delete</button>
             </div>
           </div>
